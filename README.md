@@ -1,9 +1,19 @@
-### Nicholas Robert Beckham (`@nibih`)
+<div align="center">
+  <a href="https://nibih.is-a.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Nicholas Robert Beckham — Software, WebGL & AI Engineer" src="./assets/hero-light.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
-**Software, WebGL & AI Engineer** based in Jakarta — Co-founder at **Ganymede Intelligent Systems**.  
-5+ years building full-stack product systems, interactive 3D/WebGL web experiences, and AI retrieval workflows.
-
-[Portfolio](https://nibih.is-a.dev) · [Interactive Lab](https://nibih.is-a.dev/showcase) · [LinkedIn](https://www.linkedin.com/in/nibih) · [X](https://x.com/realnibih)
+<p align="center">
+  <a href="https://nibih.is-a.dev">Portfolio</a> ·
+  <a href="https://nibih.is-a.dev/showcase">Interactive Lab</a> ·
+  <a href="https://www.linkedin.com/in/nibih">LinkedIn</a> ·
+  <a href="https://x.com/realnibih">X</a>
+</p>
 
 ---
 
@@ -23,6 +33,18 @@
 | **Backend & Cloud** | Node.js, Go, Deno, PostgreSQL, Supabase, Firebase, AWS, GCP |
 | **AI / ML** | Python, PyTorch, TensorFlow, LangChain, CLIP, Semantic Search & RecSys |
 | **Systems** | Full-Stack Architecture, Performance & Accessibility, ID–JP Bridge Engineering |
+
+---
+
+#### Live Telemetry
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="GitHub Telemetry for @nibih" src="./assets/stats-light.svg" width="100%" />
+  </picture>
+</div>
 
 ---
 
