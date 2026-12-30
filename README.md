@@ -19,9 +19,9 @@
 
 #### What I'm Building
 
-- **[Ganymede-AI · Alarise](https://nibih.is-a.dev/showcase/alarise)** — Semantic search engine and AI workflow platform for structured knowledge retrieval and real-time synthesis.
+- **[Ganymede-AI · Alarise](https://nibih.is-a.dev/showcase)** — Semantic search engine and AI workflow platform for structured knowledge retrieval and real-time synthesis.
 - **ArtMunchie** — Art discovery platform powered by vector-based recommendations and direct fan-to-artist support, designed around fair discovery rather than engagement bait.
-- **[Interactive WebGL & Creative Lab](https://nibih.is-a.dev/showcase)** — Three.js spatial fields, physics sandboxes, and playful frontend experiments ([3D Spatial Field](https://nibih.is-a.dev/showcase/webgl-city), [Alarise Search Demo](https://nibih.is-a.dev/showcase/alarise)).
+- **[Interactive WebGL & Creative Lab](https://nibih.is-a.dev/showcase)** — Three.js spatial fields, physics sandboxes, and playful frontend experiments (see live demos at [nibih.is-a.dev/showcase](https://nibih.is-a.dev/showcase)).
 
 ---
 
